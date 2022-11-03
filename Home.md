@@ -53,7 +53,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 
 ### **Kuidas rakendad selles projektis õpitut järgmistes arendusprojektides?**
 * Tene Tiitma - Figma kasutamine on nüüd rohkem tuttav ning saan edaspidi julgemalt kasutada. Suhtlus ja teistega arvestamine on tiimitöös megalt oluline!
-* Kertu Beljäev -
+* Kertu Beljäev - Õppisin figmat rohkem tundma ja saan seda oma järgmises projektis kasutada.
 * Kersti Kuusksalu - Õppisin Figmat rohkem kasutama ja sain koodi kirjutamises teatud loogikad paremini selgemaks.
 * Karl Rüütel -
 * Kaspar Vakkum - Oskan oma oskuseid järgmistes projektites ka kasutada.
@@ -62,7 +62,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 
 ### **Üks pehme oskus, mida õppisin ja endas arendasin**
 * Tene Tiitma - Suhtlemist tiimikaaslastega arendasin oluliselt ning julgen pakkuda välja ka oma ideid.
-* Kertu Beljäev -
+* Kertu Beljäev - Õppisin paremini tiimikaaslastega suhtlema ning oma ideid välja pakkuma.
 * Kersti Kuusksalu - Tiimisisene suhtlemine erinevates etappides ja selge tööjaotus on vajalik.
 * Karl Rüütel -
 * Kaspar Vakkum - Ma õppisin teisi juhendama ja aitama
@@ -71,7 +71,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 
 ### **Üks tehniline oskus, mida õppisin ja endas arendasin**
 * Tene Tiitma - Igale poole ei tasu kohe paddingut lisada, et asjad "tunduksid" õiges kohas :) On targemaid valikuid!
-* Kertu Beljäev -
+* Kertu Beljäev - Mina õppisin rohkem telefoni vaate kohta ja kuidas seda teha.
 * Kersti Kuusksalu - Tuleb aru saada, millised käsklused on koodis üle ja mida saaks lihtsamalt lahendada. 
 * Karl Rüütel -
 * Kaspar Vakkum - Ma arendasin oma JavaScripti ja CSSi oskuseid veits.
