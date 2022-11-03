@@ -58,7 +58,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Karl Rüütel -
 * Kaspar Vakkum - Oskan oma oskuseid järgmistes projektites ka kasutada.
 * Karl Patric Rohi - Saan enda uusi kui ka vanu oskusi ära kasutada uutes projektides.
-* Kristjan Lessel -
+* Kristjan Lessel - Õppinud palju uusi asju nii programmeerimises kui ka probleemide lahendamises.
 
 ### **Üks pehme oskus, mida õppisin ja endas arendasin**
 * Tene Tiitma - Suhtlemist tiimikaaslastega arendasin oluliselt ning julgen pakkuda välja ka oma ideid.
