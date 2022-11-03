@@ -57,7 +57,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Kersti Kuusksalu -
 * Karl Rüütel -
 * Kaspar Vakkum - Oskan oma oskuseid järgmistes projektites ka kasutada.
-* Karl Patric Rohi -
+* Karl Patric Rohi - Saan enda uusi kui ka vanu oskusi ära kasutada uutes projektides.
 * Kristjan Lessel -
 
 ### **Üks pehme oskus, mida õppisin ja endas arendasin**
@@ -66,7 +66,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Kersti Kuusksalu -
 * Karl Rüütel -
 * Kaspar Vakkum - Ma õppisin teisi juhendama ja aitama
-* Karl Patric Rohi -
+* Karl Patric Rohi - Õppisin rohkem suhtlemisoskust arendama.
 * Kristjan Lessel -
 
 ### **Üks tehniline oskus, mida õppisin ja endas arendasin**
@@ -75,5 +75,5 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Kersti Kuusksalu -
 * Karl Rüütel -
 * Kaspar Vakkum - Ma arendasin oma JavaScripti ja CSSi oskuseid veits.
-* Karl Patric Rohi -
+* Karl Patric Rohi - Arendasin endas kuidas teha mobile vaateid ja natukene CSSi.
 * Kristjan Lessel -
