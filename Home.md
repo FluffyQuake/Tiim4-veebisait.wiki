@@ -67,7 +67,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Karl Rüütel -
 * Kaspar Vakkum - Ma õppisin teisi juhendama ja aitama
 * Karl Patric Rohi - Õppisin rohkem suhtlemisoskust arendama.
-* Kristjan Lessel -
+* Kristjan Lessel - Oskus suhelda ja oma ideid pakkuda
 
 ### **Üks tehniline oskus, mida õppisin ja endas arendasin**
 * Tene Tiitma - Igale poole ei tasu kohe paddingut lisada, et asjad "tunduksid" õiges kohas :) On targemaid valikuid!
