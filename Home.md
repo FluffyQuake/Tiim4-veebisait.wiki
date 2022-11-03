@@ -76,4 +76,4 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Karl Rüütel -
 * Kaspar Vakkum - Ma arendasin oma JavaScripti ja CSSi oskuseid veits.
 * Karl Patric Rohi - Arendasin endas kuidas teha mobile vaateid ja natukene CSSi.
-* Kristjan Lessel -
+* Kristjan Lessel - Arendasin oma oskusi JS-i ja Cssi.
