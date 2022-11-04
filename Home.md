@@ -31,6 +31,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * ReadMe kirjutamine
 
 **3.PÄEV**
+* Wikisse viimaste asjade lisamine
 * Esitlus
 
 ***
