@@ -54,9 +54,9 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 
 ### **Kuidas rakendad selles projektis õpitut järgmistes arendusprojektides?**
 * Tene Tiitma - Figma kasutamine on nüüd rohkem tuttav ning saan edaspidi julgemalt kasutada. Suhtlus ja teistega arvestamine on tiimitöös megalt oluline!
-* Kertu Beljäev - Õppisin figmat rohkem tundma ja saan seda oma järgmises projektis kasutada.
+* Kertu Beljäev - Õppisin figmat rohkem tundma ja saan seda oma järgmistes projektides kasutada.
 * Kersti Kuusksalu - Õppisin Figmat rohkem kasutama ja sain koodi kirjutamises teatud loogikad paremini selgemaks.
-* Karl Rüütel - õppisin guidas figmat kasutada ja selles disainida asju.
+* Karl Rüütel - õppisin kuidas figmat kasutada ja selles disainida asju.
 * Kaspar Vakkum - Oskan oma oskuseid järgmistes projektites ka kasutada.
 * Karl Patric Rohi - Saan enda uusi kui ka vanu oskusi ära kasutada uutes projektides.
 * Kristjan Lessel - Õppinud palju uusi asju nii programmeerimises kui ka probleemide lahendamises.
