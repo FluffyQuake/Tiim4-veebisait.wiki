@@ -73,7 +73,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Tene Tiitma - Igale poole ei tasu kohe paddingut lisada, et asjad "tunduksid" õiges kohas :) On targemaid valikuid!
 * Kertu Beljäev - Mina õppisin rohkem telefoni vaate kohta ja kuidas seda teha.
 * Kersti Kuusksalu - Tuleb aru saada, millised käsklused on koodis üle ja mida saaks lihtsamalt lahendada. 
-* Karl Rüütel -
+* Karl Rüütel - arendasin oma htmli oskuseid natukene.
 * Kaspar Vakkum - Ma arendasin oma JavaScripti ja CSSi oskuseid veits.
 * Karl Patric Rohi - Arendasin endas kuidas teha mobile vaateid ja natukene CSSi.
 * Kristjan Lessel - Arendasin oma oskusi JS-i ja CSSi.
