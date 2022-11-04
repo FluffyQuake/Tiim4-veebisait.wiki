@@ -55,7 +55,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Tene Tiitma - Figma kasutamine on nüüd rohkem tuttav ning saan edaspidi julgemalt kasutada. Suhtlus ja teistega arvestamine on tiimitöös megalt oluline!
 * Kertu Beljäev - Õppisin figmat rohkem tundma ja saan seda oma järgmises projektis kasutada.
 * Kersti Kuusksalu - Õppisin Figmat rohkem kasutama ja sain koodi kirjutamises teatud loogikad paremini selgemaks.
-* Karl Rüütel -
+* Karl Rüütel - õppisin guidas figmat kasutada ja selles disainida asiu.
 * Kaspar Vakkum - Oskan oma oskuseid järgmistes projektites ka kasutada.
 * Karl Patric Rohi - Saan enda uusi kui ka vanu oskusi ära kasutada uutes projektides.
 * Kristjan Lessel - Õppinud palju uusi asju nii programmeerimises kui ka probleemide lahendamises.
@@ -64,7 +64,7 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 * Tene Tiitma - Suhtlemist tiimikaaslastega arendasin oluliselt ning julgen pakkuda välja ka oma ideid.
 * Kertu Beljäev - Õppisin paremini tiimikaaslastega suhtlema ning oma ideid välja pakkuma.
 * Kersti Kuusksalu - Tiimisisene suhtlemine erinevates etappides ja selge tööjaotus on vajalik.
-* Karl Rüütel -
+* Karl Rüütel - Õppisin paremini tiimis tõõtama.
 * Kaspar Vakkum - Ma õppisin teisi juhendama ja aitama
 * Karl Patric Rohi - Õppisin rohkem suhtlemisoskust arendama.
 * Kristjan Lessel - Oskus suhelda ja oma ideid pakkuda
