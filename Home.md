@@ -32,6 +32,8 @@ Luua Ametikoolile 100nda sünnipäeva puhul portfoolio.
 
 **3.PÄEV**
 * Wikisse viimaste asjade lisamine
+* Figma parandamine
+* Kodulehel paranduste tegemine
 * Esitlus
 
 ***
